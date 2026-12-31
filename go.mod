@@ -1,6 +1,6 @@
 module github.com/podtato-head/podtato-head-app
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/gorilla/mux v1.8.1
@@ -32,6 +32,6 @@ require (
 	github.com/xrash/smetrics v0.0.0-20201216005158-039620a65673 // indirect
 	golang.org/x/sys v0.10.0 // indirect
 	golang.org/x/term v0.10.0 // indirect
-	golang.org/x/text v0.11.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.30.0 // indirect
 )
